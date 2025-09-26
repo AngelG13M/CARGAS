@@ -1,0 +1,46 @@
+{
+  "placeholderImages": [
+    {
+      "id": "home-hero",
+      "description": "Truck on a highway at sunset.",
+      "imageUrl": "https://images.unsplash.com/photo-1636070762406-4262052fa6ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0cnVjayUyMGhpZ2h3YXl8ZW58MHx8fHwxNzU4ODU0MTI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "truck highway"
+    },
+    {
+      "id": "driver-1",
+      "description": "Portrait of a male driver.",
+      "imageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg4MzA1NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "driver-2",
+      "description": "Portrait of a female driver.",
+      "imageUrl": "https://images.unsplash.com/photo-1609505848912-b7c3b8b4beda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc1ODc1MTMyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "driver-3",
+      "description": "Portrait of a male driver.",
+      "imageUrl": "https://images.unsplash.com/photo-1583195763986-0231686dcd43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg4MzA1NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "truck-1",
+      "description": "A large white truck.",
+      "imageUrl": "https://images.unsplash.com/photo-1636005407119-72550bf2c7c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3aGl0ZSUyMHRydWNrfGVufDB8fHx8MTc1ODgyNDgyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white truck"
+    },
+    {
+      "id": "truck-2",
+      "description": "A red delivery truck.",
+      "imageUrl": "https://images.unsplash.com/photo-1631796786126-b1a5241b17fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyZWQlMjB0cnVja3xlbnwwfHx8fDE3NTg3OTQ1NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "red truck"
+    },
+    {
+      "id": "truck-3",
+      "description": "A blue cargo truck.",
+      "imageUrl": "https://images.unsplash.com/photo-1562811950-41d4a4944a4b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxibHVlJTIwdHJ1Y2t8ZW58MHx8fHwxNzU4ODI0ODI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blue truck"
+    }
+  ]
+}
